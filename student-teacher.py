@@ -1,6 +1,6 @@
 name=Snehalata
 age=19
-usn=01fe24bca179
+usn=01fe24179
 address=Basel Mission Compound
 print("Name:",name)
 print("Age:",age)
